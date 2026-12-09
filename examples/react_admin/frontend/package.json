@@ -19,8 +19,8 @@
     "@types/node": "^20.10.7",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitejs/plugin-react": "^6.0.3",
     "eslint": "^8.43.0",
     "eslint-config-prettier": "^8.8.0",
@@ -28,7 +28,7 @@
     "eslint-plugin-react-hooks": "^4.6.0",
     "prettier": "^2.8.8",
     "typescript": "^5.1.6",
-    "vite": "^8.1.6"
+    "vite": "^8.4.2"
   },
   "overrides": {
     "yaml": "^1.10.3",
@@ -41,7 +41,8 @@
     "react-router-dom@>=6.30.2 <6.30.6": "^6.30.6",
     "js-yaml@>=4.0.0 <4.3.2": "^4.3.2",
     "browserslist@>=4.0.0 <4.28.7": "^4.28.7",
-    "follow-redirects@<1.16.2": "^1.16.2"
+    "follow-redirects@<1.16.2": "^1.16.2",
+    "cross-spawn@<7.1.1": "^7.1.2"
   },
   "name": "react-admin"
 }
