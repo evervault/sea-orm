@@ -32,7 +32,7 @@ importers:
         version: 18.2.17
       '@vitejs/plugin-react':
         specifier: 4.2.1
-        version: 4.2.1(vite@6.4.5(lightningcss@1.33.0))
+        version: 4.2.1(vite@6.4.6(lightningcss@1.33.0))
       eslint:
         specifier: 8.55.0
         version: 8.55.0
@@ -46,8 +46,8 @@ importers:
         specifier: 0.4.5
         version: 0.4.5(eslint@8.55.0)
       vite:
-        specifier: 6.4.5
-        version: 6.4.5(lightningcss@1.33.0)
+        specifier: 6.4.6
+        version: 6.4.6(lightningcss@1.33.0)
 
 packages:
 
@@ -1592,8 +1592,8 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -2046,14 +2046,14 @@ snapshots:
 
   '@ungap/structured-clone@1.3.3': {}
 
-  '@vitejs/plugin-react@4.2.1(vite@6.4.5(lightningcss@1.33.0))':
+  '@vitejs/plugin-react@4.2.1(vite@6.4.6(lightningcss@1.33.0))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7)
       '@babel/plugin-transform-react-jsx-source': 7.29.7(@babel/core@7.29.7)
       '@types/babel__core': 7.20.5
       react-refresh: 0.14.2
-      vite: 6.4.5(lightningcss@1.33.0)
+      vite: 6.4.6(lightningcss@1.33.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3386,7 +3386,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite@6.4.5(lightningcss@1.33.0):
+  vite@6.4.6(lightningcss@1.33.0):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
